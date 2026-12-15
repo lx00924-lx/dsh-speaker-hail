@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Speaker Hail",
+    "description": "Lets the agent speak a message aloud through the computer's speakers to call you back (tools: call_user / stop_hailing; rounds and interval adjustable)."
+  }
+}

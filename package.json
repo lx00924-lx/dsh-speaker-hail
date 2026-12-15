@@ -1,0 +1,44 @@
+{
+  "name": "@local/speaker-hail",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "喇叭喊人：让 AI 用电脑喇叭把一句话大声念出来，在你不在电脑前时把你喊回来。工具：call_user / stop_hailing（轮数、间隔、语速可调，可一直喊到停）。",
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "deepseek-harness",
+    "speaker-hail",
+    "text-to-speech",
+    "windows"
+  ],
+  "exports": {
+    ".": "./index.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "icon.svg",
+    "README.md",
+    "LICENSE",
+    "NOTICE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/lx00924-lx/dsh-speaker-hail.git"
+  },
+  "bugs": {
+    "url": "https://github.com/lx00924-lx/dsh-speaker-hail/issues"
+  },
+  "homepage": "https://github.com/lx00924-lx/dsh-speaker-hail",
+  "license": "Apache-2.0",
+  "author": "lx00924-lx",
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  }
+}

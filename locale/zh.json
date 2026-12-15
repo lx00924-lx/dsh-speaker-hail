@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "喇叭喊人",
+    "description": "让 AI 用电脑喇叭把一句话大声念出来，把你从别处喊回来（工具 call_user / stop_hailing；轮数、间隔可调，可一直喊到停）。"
+  }
+}

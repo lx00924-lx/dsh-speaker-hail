@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="Loudspeaker with sound waves">
+  <rect x="1" y="1" width="62" height="62" rx="15" fill="#111c2b"/>
+  <rect x="1" y="1" width="62" height="62" rx="15" fill="none" stroke="#2b4055" stroke-width="2"/>
+  <path d="M14 26.5h6.2L31 18.4a1.6 1.6 0 0 1 2.6 1.2v24.8a1.6 1.6 0 0 1-2.6 1.2l-10.8-8.1H14a2 2 0 0 1-2-2v-7a2 2 0 0 1 2-2z" fill="#f1f5f9"/>
+  <path d="M40 24.5c2.6 2.2 4 4.9 4 7.5s-1.4 5.3-4 7.5" fill="none" stroke="#38bdf8" stroke-width="3.2" stroke-linecap="round"/>
+  <path d="M46.5 18.5c4.8 4 7.5 8.5 7.5 13.5s-2.7 9.5-7.5 13.5" fill="none" stroke="#38bdf8" stroke-width="3.2" stroke-linecap="round" opacity="0.55"/>
+</svg>

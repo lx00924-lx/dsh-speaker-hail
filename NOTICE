@@ -1,0 +1,36 @@
+dsh-speaker-hail（喇叭喊人）
+Copyright (C) 2026 lx00924-lx
+https://github.com/lx00924-lx/dsh-speaker-hail
+
+本项目以 Apache License 2.0 发布，完整条款见同目录 LICENSE。
+
+  Licensed under the Apache License, Version 2.0 (the "License");
+  you may not use this file except in compliance with the License.
+  You may obtain a copy of the License at
+
+      http://www.apache.org/licenses/LICENSE-2.0
+
+  Unless required by applicable law or agreed to in writing, software
+  distributed under the License is distributed on an "AS IS" BASIS,
+  WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+
+------------------------------------------------------------------------------
+免责声明
+
+* 本插件按“现状”提供，不附带任何明示或默示的担保（含适销性、特定用途适用性、
+  不侵权）。作者不对任何直接、间接、附带或后果性损害承担责任。
+* 本插件会把 `message` 交给 Windows 的语音合成器**从扬声器大声念出来**，请自行
+  注意使用场合与音量；在公共场合使用可能打扰他人。
+* 语音合成由操作系统自带的 `System.Speech.Synthesis` 完成，本插件不附带任何
+  第三方语音或 TTS 引擎。
+
+------------------------------------------------------------------------------
+第三方名称与商标
+
+* 本插件为**独立第三方项目**，与任何宿主产品或服务提供方**无任何隶属、合作、
+  赞助或背书关系**。
+* 若在文档或兼容性说明中提及宿主或其它产品的名称与标识，仅用于**说明兼容性与
+  互操作性**（指称性合理使用）；相关名称与标识归其各自权利人所有，不表示任何
+  官方认证或授权。Apache License 2.0 第 6 条亦明确：本许可不授予任何商标权。
+* 本插件**不包含**任何宿主项目的源码：它只在运行时调用宿主对外暴露的工具注册
+  服务（`ctx.tools.register`）。宿主自身的版权与许可归其作者。

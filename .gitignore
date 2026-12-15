@@ -1,0 +1,5 @@
+node_modules/
+*.log
+.DS_Store
+# 开发过程的历史备份（留在本机，不进仓库）
+index.js.bak-*

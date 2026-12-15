@@ -1,0 +1,10 @@
+- insert:
+    - id: speaker-hail
+      name: '@local/speaker-hail'
+      config:
+        voice: auto
+        rate: -1
+        volume: 100
+        repeat: 1
+        chime: true
+        maxChars: 400

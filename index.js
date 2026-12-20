@@ -262,31 +262,34 @@ export function apply(ctx, config) {
   const definition = {
     name: TOOL_NAME,
     description,
+    // ⚠️ 2026-12-21：parameters 必须是标准 JSON Schema（type / properties / required 数组）。
+    // 原来把字段直接摊在 parameters 下、把 required 写成属性里的布尔值 —— DeepSeek 能容忍，
+    // 但 Gemini（AI Studio）的 function declaration 会直接 400 "Request contains an invalid argument"。
     parameters: {
-      message: {
-        type: 'string',
-        required: true,
-        description:
-          `What to say out loud, in the user's language: one or two short sentences (at most ${settings.maxChars} characters) phrased the way you would call them across a room.`,
+      type: 'object',
+      properties: {
+        message: {
+          type: 'string',
+          description:
+            `What to say out loud, in the user's language: one or two short sentences (at most ${settings.maxChars} characters) phrased the way you would call them across a room.`,
+        },
+        repeat: {
+          type: 'integer',
+          description:
+            `How many times to repeat the phrase (1-5). Default ${settings.repeat}; use 2-3 when the user may be in another room.`,
+        },
+        rounds: {
+          type: 'integer',
+          description:
+            `How many rounds to hail (1-9999). Default ${settings.rounds}. Each round speaks the phrase, then waits intervalSeconds. Use 1 for a single call; 3-8 when the user is likely away from the screen.`,
+        },
+        intervalSeconds: {
+          type: 'integer',
+          description:
+            `Seconds to wait between rounds (3-300). Default ${settings.intervalSeconds}. 25-40 suits a room-scale hail; keep it under a minute so it still sounds like calling, not an alarm.`,
+        },
       },
-      repeat: {
-        type: 'integer',
-        required: false,
-        description:
-          `How many times to repeat the phrase (1-5). Default ${settings.repeat}; use 2-3 when the user may be in another room.`,
-      },
-      rounds: {
-        type: 'integer',
-        required: false,
-        description:
-          `How many rounds to hail (1-9999). Default ${settings.rounds}. Each round speaks the phrase, then waits intervalSeconds. Use 1 for a single call; 3-8 when the user is likely away from the screen.`,
-      },
-      intervalSeconds: {
-        type: 'integer',
-        required: false,
-        description:
-          `Seconds to wait between rounds (3-300). Default ${settings.intervalSeconds}. 25-40 suits a room-scale hail; keep it under a minute so it still sounds like calling, not an alarm.`,
-      },
+      required: ['message'],
     },
     output: {
       // ⚠️ 2026-11-18：DSH 的 output.schema 是**标准 JSON Schema**，

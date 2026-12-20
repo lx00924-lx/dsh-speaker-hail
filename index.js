@@ -434,7 +434,7 @@ export function apply(ctx, config) {
       'Stop the background rounds started by call_user. Call this as soon as the user responds in any way \u2014 ' +
       'you decide from the meaning of what they said, not from a fixed keyword. ' +
       'Returns what was still running, or a note that nothing was.',
-    parameters: {},
+    parameters: { type: 'object', properties: {} },
     output: {
       schema: {
         type: 'object',
